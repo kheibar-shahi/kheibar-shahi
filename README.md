@@ -2,7 +2,7 @@
 
 IT-student ved **Høyskolen Kristiania** i Oslo, på tredje semester. Jeg liker å bygge ting som faktisk blir brukt: fullstack-webapper, Android-apper og små verktøy som løser egne problemer.
 
-- 🎓 Bachelor i IT ved Høyskolen Kristiania (2025–)
+- 🎓 Studerer IT ved Høyskolen Kristiania (startet høsten 2025)
 - 🛠️ Jobber mest med **React + TypeScript**, **C# / ASP.NET Core** og **Kotlin / Jetpack Compose**
 - 🔐 Interessert i informasjonssikkerhet; laget min egen øvingsplattform til eksamen
 - 📍 Oslo, Norge
