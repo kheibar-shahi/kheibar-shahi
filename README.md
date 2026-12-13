@@ -3,6 +3,7 @@
 IT-student ved **Høyskolen Kristiania** i Oslo, på tredje semester. Jeg liker å bygge ting som faktisk blir brukt: fullstack-webapper, Android-apper og små verktøy som løser egne problemer.
 
 - 🎓 Studerer IT ved Høyskolen Kristiania (startet høsten 2025)
+- 🏠 Driver [**Nabosiden**](https://nabosiden.no): moderne nettsider for små bedrifter i Oslo-området
 - 🛠️ Jobber mest med **React + TypeScript**, **C# / ASP.NET Core** og **Kotlin / Jetpack Compose**
 - 🔐 Interessert i informasjonssikkerhet; laget min egen øvingsplattform til eksamen
 - 📍 Oslo, Norge
@@ -30,6 +31,12 @@ IT-student ved **Høyskolen Kristiania** i Oslo, på tredje semester. Jeg liker 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+## Nabosiden
+
+[![Nabosiden – moderne nettside for bedriften din](assets/nabosiden.png)](https://nabosiden.no)
+
+**[nabosiden.no](https://nabosiden.no)** er min egen nettsidetjeneste for småbedrifter: fast pris, ferdig på tre uker, og jeg tar meg av det tekniske. Selve siden er laget i **React (Vite)** med et **ASP.NET Core**-API i C# for priser og kontaktskjema (validering, rate limiting og e-postvarsling). Den kjører på Render.
 
 ## Utvalgte prosjekter
 
